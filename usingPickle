@@ -1,0 +1,12 @@
+import pickle
+fruits=['apple','oranges','banana','lichi']
+x=7
+y=3.14
+nuts=['almond', 'peanuts']
+grades=[99,100,56,77,85]
+with open('myData.pkl','wb') as f:
+    pickle.dump(fruits,f)
+    pickle.dump(x,f)
+    pickle.dump(y,f)
+    pickle.dump(nuts,f)
+    pickle.dump(grades,f)

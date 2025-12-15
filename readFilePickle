@@ -1,0 +1,20 @@
+import pickle
+
+with open('myData.pkl','rb') as f:
+   a=pickle.load(f)
+   b=pickle.load(f)
+   c=pickle.load(f)
+   d=pickle.load(f)
+   e=pickle.load(f)
+print(a)
+print(b)
+print(c)
+print(d)
+print(e)
+
+   
+#    dump(fruits,f)
+#     pickle.dump(x,f)
+#     pickle.dump(y,f)
+#     pickle.dump(nuts,f)
+#     pickle.dump(grades,f)
